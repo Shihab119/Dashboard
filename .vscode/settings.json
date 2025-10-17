@@ -1,0 +1,29 @@
+{
+  "workbench.colorCustomizations": {
+    "editorGroupHeader.tabsBackground": "#242424",
+    "activityBar.background": "#242424",
+    "sideBar.background": "#141422",
+    "minimap.background": "#141422",
+    "tab.activeBackground": "#363636",
+    "tab.inactiveBackground": "#242424",
+    "terminal.border": "#2c2c54",
+    "terminal.background": "#07070b",
+    "statusBar.background": "#242424",
+    "scrollbarSlider.background": "#474787",
+    "scrollbarSlider.hoverBackground": "#706fd3",
+    "terminal.foreground": "#b922af",
+    "terminal.fontFamily": "ubuntu mono",
+    "terminal.fontSize": 10,
+    "terminalCursor.background": "#141422",
+    "terminalCursor.foreground": "#22b97d",
+    "activityBar.foreground": "#FBFBFB",
+    "titleBar.activeBackground": "#242424",
+    "titleBar.activeForeground": "#FBFBFB",
+    "titleBar.inactiveBackground": "#121212",
+    "titleBar.inactiveForeground": "#FBFBFB",
+    "tab.hoverBackground": "#363636",
+    "tab.unfocusedHoverBackground": "#363636",
+    "titleBar.border": "#242424",
+    "sideBarTitle.background": "#242424"
+  }
+}
